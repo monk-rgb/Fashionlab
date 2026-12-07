@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+tailor_measurements.db*
+.streamlit/secrets.toml
