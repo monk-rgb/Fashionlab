@@ -2,7 +2,7 @@
 
 A mobile-friendly Streamlit app for saving customer measurements and tailoring jobs.
 It includes customer search and status filters, a job overview, and CSV, Excel, and JSON backup exports.
-The Workshop page provides a cutting-table workspace with selectable tailoring tools, sample fabrics, and custom fabric-image uploads. The workspace is temporary for the current app session.
+The Workshop page provides an interactive cutting table with chalk drawing, full-table rulers calibrated to adjustable table dimensions, ruler-guided or freehand cuts, tape measurements in centimeters, pins, seam-ripper cleanup, and movable gridded pattern paper. It includes sample fabrics and custom fabric-image uploads. The workspace is temporary for the current app session.
 
 ## Files
 - `app.py` — complete application
